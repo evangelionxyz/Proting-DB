@@ -6,7 +6,8 @@ This project contains a PostgreSQL database design for a **career planning**, **
 
 - `ddl.sql` — database schema / table definitions
 - `dml.sql` — sample seed data and example queries
-- `ERD.md` — entity relationship diagram in Mermaid format
+- `ERD.md` — physical/logical entity relationship diagram in Mermaid format
+- `ERD_CHEN.md` — Chen-based conceptual ERD in Mermaid flowchart format
 
 ## Business Goal
 
@@ -351,13 +352,16 @@ This is the replacement for the old `next_role` column.
 1. Run `ddl.sql`
 2. Run `dml.sql`
 3. Execute the example queries in `dml.sql`
-4. Open `ERD.md` to view the relationship diagram
+4. Open `ERD.md` to view the physical/logical relationship diagram
+5. Open `ERD_CHEN.md` to view the Chen-based conceptual diagram
 
 ---
 
 ## ERD Preview
 
 See full diagram in `ERD.md`.
+
+For a more conceptual Chen-style view, see `ERD_CHEN.md`.
 
 ```mermaid
 erDiagram
